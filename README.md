@@ -8,8 +8,19 @@ and the **final grade**, discovers **behaviour groups** with clustering, and ser
 > ⚠️ **Risk estimates are statistical indications, not definitive judgments.** They are learned from two Portuguese schools (2005-06)
 > and must never be used alone to label, grade or make decisions about a student.
 
-**🔗 Live app:** _<paste your Streamlit Community Cloud URL here>_  
-**👥 Team:** Shaimaa Kotit (24100570) · Doha Elaraby (24100571) · Rohima Ahmed (24100546) · Jasmine Beshir (24100515) · Sarah Ahmed (24100558) · Lara Hatem (24100605)
+**Live app:** https://data-mining-project-x87twrf4wurd8eu2nbqqjb.streamlit.app/  
+**GitHub repository:** https://github.com/dohaalaraby-lang/Data-Mining-Project
+
+**Team**
+
+| Name | ID | GitHub |
+|---|---|---|
+| Shaimaa Kotit | 24100570 | [Shaimaakotit-29](https://github.com/Shaimaakotit-29) |
+| Doha Elaraby | 24100571 | [dohaalaraby-lang](https://github.com/dohaalaraby-lang) |
+| Rohima Ahmed | 24100546 | [rohimaahmed101-sys](https://github.com/rohimaahmed101-sys) |
+| Jasmine Beshir | 24100515 | [jasminebeshir3-pixel](https://github.com/jasminebeshir3-pixel) |
+| Sarah Ahmed | 24100558 | [sarahmoukhtar3-a11y](https://github.com/sarahmoukhtar3-a11y) |
+| Lara Hatem | 24100605 | [laraalkilany9-hub](https://github.com/laraalkilany9-hub) |
 
 ---
 
@@ -42,7 +53,8 @@ Clustering (K-Means, k = 4, grades excluded) finds four behaviour groups whose A
 ├── notebooks/student_performance_analysis.ipynb   # complete executed workflow (EDA → insights → future work)
 ├── figures/                    # all report/EDA figures (PNG)
 ├── report/Student_Risk_Report.pdf
-└── presentation/               # slide deck (.pptx)
+├── presentation/               # slide deck (.pptx)
+└── run_app.bat                 # one-click local start on Windows
 ```
 
 ## 3. Run locally
@@ -53,6 +65,8 @@ pip install -r requirements.txt
 streamlit run streamlit_app.py                         # opens http://localhost:8501
 ```
 
+On Windows you can also double-click `run_app.bat`, which creates the virtual environment, installs the requirements and starts the app.
+
 *Re-train everything (≈ 8 min on one CPU; optional – trained models are already in `models/`):*
 ```bash
 python src/train.py
@@ -62,12 +76,14 @@ python src/train.py
 
 If a model file is missing or was saved with an incompatible scikit-learn version, the app **automatically re-trains** with the same code on first start (~2 min).
 
-## 4. Publish a public link (Streamlit Community Cloud – free)
+## 4. Live deployment
 
-1. Create a **public** GitHub repository and push this folder (`git init && git add . && git commit -m "init" && git remote add origin <url> && git push -u origin main`).
-2. Go to <https://share.streamlit.io> → *New app* → choose the repo, branch `main`, main file **`streamlit_app.py`** → *Deploy*.
-3. Wait ~3-5 minutes, open the URL, test every page, then paste the URL at the top of this README and in the report.
-   (Alternative: Hugging Face Spaces → *Streamlit* SDK → upload the same files.)
+The app is deployed on Streamlit Community Cloud and can be opened without installing anything:
+
+**https://data-mining-project-x87twrf4wurd8eu2nbqqjb.streamlit.app/**
+
+The source code is in this repository (https://github.com/dohaalaraby-lang/Data-Mining-Project); the deployment reads `streamlit_app.py` from the `main` branch, so changes pushed to `main` are picked up automatically.
+The first load can take a minute if the app was asleep.
 
 ## 5. What the app does (meets the deployment standards)
 
