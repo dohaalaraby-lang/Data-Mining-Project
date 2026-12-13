@@ -1,0 +1,416 @@
+{
+  "n_train": 836,
+  "n_test": 208,
+  "scenarios": {
+    "A": {
+      "with_grades": false,
+      "best_classifier": "SVM (RBF)",
+      "best_regressor": "Random Forest",
+      "classification": [
+        {
+          "model": "Baseline (majority)",
+          "cv_macro_f1_default": 0.2215,
+          "cv_macro_f1_tuned": 0.2215,
+          "test_accuracy": 0.5,
+          "test_balanced_acc": 0.3333,
+          "test_macro_f1": 0.2222,
+          "test_weighted_f1": 0.3333,
+          "test_recall_at_risk": 0.0,
+          "test_precision_at_risk": 0.0,
+          "test_roc_auc_ovr": 0.5
+        },
+        {
+          "model": "Logistic Regression",
+          "cv_macro_f1_default": 0.5131,
+          "cv_macro_f1_tuned": 0.5243,
+          "test_accuracy": 0.5913,
+          "test_balanced_acc": 0.6329,
+          "test_macro_f1": 0.5955,
+          "test_weighted_f1": 0.586,
+          "test_recall_at_risk": 0.6957,
+          "test_precision_at_risk": 0.5333,
+          "test_roc_auc_ovr": 0.7682
+        },
+        {
+          "model": "Decision Tree",
+          "cv_macro_f1_default": 0.4222,
+          "cv_macro_f1_tuned": 0.4688,
+          "test_accuracy": 0.5048,
+          "test_balanced_acc": 0.5254,
+          "test_macro_f1": 0.5005,
+          "test_weighted_f1": 0.5034,
+          "test_recall_at_risk": 0.6739,
+          "test_precision_at_risk": 0.4366,
+          "test_roc_auc_ovr": 0.7134
+        },
+        {
+          "model": "Random Forest",
+          "cv_macro_f1_default": 0.504,
+          "cv_macro_f1_tuned": 0.542,
+          "test_accuracy": 0.625,
+          "test_balanced_acc": 0.6052,
+          "test_macro_f1": 0.6096,
+          "test_weighted_f1": 0.6238,
+          "test_recall_at_risk": 0.5217,
+          "test_precision_at_risk": 0.5714,
+          "test_roc_auc_ovr": 0.7794
+        },
+        {
+          "model": "Gradient Boosting",
+          "cv_macro_f1_default": 0.5231,
+          "cv_macro_f1_tuned": 0.5247,
+          "test_accuracy": 0.601,
+          "test_balanced_acc": 0.5567,
+          "test_macro_f1": 0.5713,
+          "test_weighted_f1": 0.5939,
+          "test_recall_at_risk": 0.4565,
+          "test_precision_at_risk": 0.5833,
+          "test_roc_auc_ovr": 0.7751
+        },
+        {
+          "model": "SVM (RBF)",
+          "cv_macro_f1_default": 0.5502,
+          "cv_macro_f1_tuned": 0.5502,
+          "test_accuracy": 0.5913,
+          "test_balanced_acc": 0.6222,
+          "test_macro_f1": 0.5931,
+          "test_weighted_f1": 0.5885,
+          "test_recall_at_risk": 0.6522,
+          "test_precision_at_risk": 0.5263,
+          "test_roc_auc_ovr": 0.763
+        }
+      ],
+      "regression": [
+        {
+          "model": "Baseline (mean)",
+          "cv_rmse": 3.9521,
+          "test_RMSE": 3.4545,
+          "test_MAE": 2.6038,
+          "test_R2": -0.0003
+        },
+        {
+          "model": "Ridge Regression",
+          "cv_rmse": 3.4831,
+          "test_RMSE": 3.0642,
+          "test_MAE": 2.255,
+          "test_R2": 0.213
+        },
+        {
+          "model": "Decision Tree",
+          "cv_rmse": 3.4046,
+          "test_RMSE": 3.3479,
+          "test_MAE": 2.4994,
+          "test_R2": 0.0605
+        },
+        {
+          "model": "Random Forest",
+          "cv_rmse": 3.2686,
+          "test_RMSE": 2.9343,
+          "test_MAE": 2.2158,
+          "test_R2": 0.2783
+        },
+        {
+          "model": "Gradient Boosting",
+          "cv_rmse": 3.3059,
+          "test_RMSE": 3.0804,
+          "test_MAE": 2.2949,
+          "test_R2": 0.2046
+        }
+      ],
+      "best_params": {
+        "Baseline (majority)": {
+          "random_state": 42
+        },
+        "Logistic Regression": {
+          "C": 0.01
+        },
+        "Decision Tree": {
+          "max_depth": 8,
+          "min_samples_leaf": 20
+        },
+        "Random Forest": {
+          "max_depth": null,
+          "max_features": 0.4,
+          "min_samples_leaf": 1,
+          "n_estimators": 200
+        },
+        "Gradient Boosting": {
+          "learning_rate": 0.1,
+          "max_depth": 3,
+          "n_estimators": 200,
+          "subsample": 0.8
+        },
+        "SVM (RBF)": {
+          "C": 1,
+          "gamma": "scale"
+        }
+      },
+      "confusion_matrix": [
+        [
+          30,
+          11,
+          5
+        ],
+        [
+          24,
+          51,
+          29
+        ],
+        [
+          3,
+          13,
+          42
+        ]
+      ],
+      "top_features": [
+        {
+          "feature": "schoolsup",
+          "importance": 0.0545
+        },
+        {
+          "feature": "failures",
+          "importance": 0.0467
+        },
+        {
+          "feature": "subject",
+          "importance": 0.0408
+        },
+        {
+          "feature": "study_minus_fail",
+          "importance": 0.0303
+        },
+        {
+          "feature": "Medu",
+          "importance": 0.021
+        },
+        {
+          "feature": "absences",
+          "importance": 0.0198
+        },
+        {
+          "feature": "Walc",
+          "importance": 0.0174
+        },
+        {
+          "feature": "studytime",
+          "importance": 0.0156
+        },
+        {
+          "feature": "internet",
+          "importance": 0.0129
+        },
+        {
+          "feature": "goout",
+          "importance": 0.0124
+        }
+      ]
+    },
+    "B": {
+      "with_grades": true,
+      "best_classifier": "Random Forest",
+      "best_regressor": "Random Forest",
+      "classification": [
+        {
+          "model": "Baseline (majority)",
+          "cv_macro_f1_default": 0.2215,
+          "cv_macro_f1_tuned": 0.2215,
+          "test_accuracy": 0.5,
+          "test_balanced_acc": 0.3333,
+          "test_macro_f1": 0.2222,
+          "test_weighted_f1": 0.3333,
+          "test_recall_at_risk": 0.0,
+          "test_precision_at_risk": 0.0,
+          "test_roc_auc_ovr": 0.5
+        },
+        {
+          "model": "Logistic Regression",
+          "cv_macro_f1_default": 0.8186,
+          "cv_macro_f1_tuned": 0.8264,
+          "test_accuracy": 0.851,
+          "test_balanced_acc": 0.8722,
+          "test_macro_f1": 0.8528,
+          "test_weighted_f1": 0.8509,
+          "test_recall_at_risk": 0.9565,
+          "test_precision_at_risk": 0.7586,
+          "test_roc_auc_ovr": 0.9645
+        },
+        {
+          "model": "Decision Tree",
+          "cv_macro_f1_default": 0.766,
+          "cv_macro_f1_tuned": 0.8202,
+          "test_accuracy": 0.7837,
+          "test_balanced_acc": 0.8148,
+          "test_macro_f1": 0.7861,
+          "test_weighted_f1": 0.7843,
+          "test_recall_at_risk": 0.8478,
+          "test_precision_at_risk": 0.619,
+          "test_roc_auc_ovr": 0.9369
+        },
+        {
+          "model": "Random Forest",
+          "cv_macro_f1_default": 0.8475,
+          "cv_macro_f1_tuned": 0.8423,
+          "test_accuracy": 0.8894,
+          "test_balanced_acc": 0.8938,
+          "test_macro_f1": 0.8888,
+          "test_weighted_f1": 0.8905,
+          "test_recall_at_risk": 0.9348,
+          "test_precision_at_risk": 0.7963,
+          "test_roc_auc_ovr": 0.9625
+        },
+        {
+          "model": "Gradient Boosting",
+          "cv_macro_f1_default": 0.8205,
+          "cv_macro_f1_tuned": 0.8405,
+          "test_accuracy": 0.8702,
+          "test_balanced_acc": 0.8613,
+          "test_macro_f1": 0.8683,
+          "test_weighted_f1": 0.8701,
+          "test_recall_at_risk": 0.8696,
+          "test_precision_at_risk": 0.8511,
+          "test_roc_auc_ovr": 0.9677
+        },
+        {
+          "model": "SVM (RBF)",
+          "cv_macro_f1_default": 0.8064,
+          "cv_macro_f1_tuned": 0.8215,
+          "test_accuracy": 0.8413,
+          "test_balanced_acc": 0.8552,
+          "test_macro_f1": 0.8422,
+          "test_weighted_f1": 0.8419,
+          "test_recall_at_risk": 0.913,
+          "test_precision_at_risk": 0.75,
+          "test_roc_auc_ovr": 0.9578
+        }
+      ],
+      "regression": [
+        {
+          "model": "Baseline (mean)",
+          "cv_rmse": 3.9521,
+          "test_RMSE": 3.4545,
+          "test_MAE": 2.6038,
+          "test_R2": -0.0003
+        },
+        {
+          "model": "Ridge Regression",
+          "cv_rmse": 1.5828,
+          "test_RMSE": 1.4083,
+          "test_MAE": 0.9002,
+          "test_R2": 0.8338
+        },
+        {
+          "model": "Decision Tree",
+          "cv_rmse": 1.6471,
+          "test_RMSE": 1.6232,
+          "test_MAE": 0.9475,
+          "test_R2": 0.7791
+        },
+        {
+          "model": "Random Forest",
+          "cv_rmse": 1.4335,
+          "test_RMSE": 1.4502,
+          "test_MAE": 0.89,
+          "test_R2": 0.8237
+        },
+        {
+          "model": "Gradient Boosting",
+          "cv_rmse": 1.4429,
+          "test_RMSE": 1.5143,
+          "test_MAE": 0.9265,
+          "test_R2": 0.8078
+        }
+      ],
+      "best_params": {
+        "Baseline (majority)": {
+          "random_state": 42
+        },
+        "Logistic Regression": {
+          "C": 0.1
+        },
+        "Decision Tree": {
+          "max_depth": 8,
+          "min_samples_leaf": 10
+        },
+        "Random Forest": {
+          "max_depth": null,
+          "max_features": "sqrt",
+          "min_samples_leaf": 1,
+          "n_estimators": 200
+        },
+        "Gradient Boosting": {
+          "learning_rate": 0.03,
+          "max_depth": 3,
+          "n_estimators": 100,
+          "subsample": 0.8
+        },
+        "SVM (RBF)": {
+          "C": 5,
+          "gamma": 0.01
+        }
+      },
+      "confusion_matrix": [
+        [
+          43,
+          3,
+          0
+        ],
+        [
+          11,
+          92,
+          1
+        ],
+        [
+          0,
+          8,
+          50
+        ]
+      ],
+      "top_features": [
+        {
+          "feature": "G2",
+          "importance": 0.1358
+        },
+        {
+          "feature": "grade_avg12",
+          "importance": 0.117
+        },
+        {
+          "feature": "subject",
+          "importance": 0.0246
+        },
+        {
+          "feature": "grade_trend",
+          "importance": 0.0236
+        },
+        {
+          "feature": "G1",
+          "importance": 0.0206
+        },
+        {
+          "feature": "goout",
+          "importance": 0.0151
+        },
+        {
+          "feature": "social_index",
+          "importance": 0.0145
+        },
+        {
+          "feature": "age",
+          "importance": 0.0117
+        },
+        {
+          "feature": "absences_log",
+          "importance": 0.0117
+        },
+        {
+          "feature": "absences",
+          "importance": 0.0111
+        }
+      ]
+    }
+  },
+  "cluster": {
+    "k": 4,
+    "silhouette": 0.10901654174422382
+  }
+}

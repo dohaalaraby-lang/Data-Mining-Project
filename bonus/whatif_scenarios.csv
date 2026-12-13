@@ -1,0 +1,5 @@
+Scenario,Model,P(At Risk) before,P(At Risk) after,Class before,Class after,Pred. G3 before,Pred. G3 after
+S1 Study 5-10 h/week instead of <2 h,A (no grades),0.5540713766231766,0.42329609258865125,At Risk,At Risk,8.69494062705679,9.379168499745102
+S2 No past failures instead of 1,A (no grades),0.5540713766231766,0.24770537868729156,At Risk,Moderate,8.69494062705679,11.403707544390736
+"S3 Less going out and weekend alcohol (goout 4->2, Walc 3->1)",A (no grades),0.5540713766231766,0.5237875971955199,At Risk,At Risk,8.69494062705679,9.038467063140212
+S4 Mid-term: G2 rises from 8 to 11,"B (G1,G2)",0.925,0.425,At Risk,Moderate,8.173661712422282,10.203017116805999

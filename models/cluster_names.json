@@ -1,0 +1,18 @@
+{
+  "1": {
+    "name": "No home internet",
+    "description": "no internet access at home. 203 students, mean G3 10.6, 26% At Risk."
+  },
+  "3": {
+    "name": "Social & high-alcohol",
+    "description": "goes out most, highest alcohol use and absences, least study time. 183 students, mean G3 10.4, 31% At Risk."
+  },
+  "0": {
+    "name": "In a relationship",
+    "description": "all in a romantic relationship, moderate habits. 257 students, mean G3 11.2, 25% At Risk."
+  },
+  "2": {
+    "name": "Focused & stable",
+    "description": "low alcohol, regular study, single, internet at home. 401 students, mean G3 12.2, 14% At Risk."
+  }
+}
